@@ -5,7 +5,7 @@
 
 // Adresse unserer Google Apps Script Web-App
 const GOOGLE_SCRIPT_URL =
-  "https://script.google.com/macros/s/AKfycbys5sW7sWwW2j4wl-6NoErftfJLb7Bb1g2W68dC9ILt6hPTXrCkYukIrHgfnGqOvRIMIA/exec";
+  "https://script.google.com/macros/s/AKfycbxsxiiR9CtC06XFd2JNnPt7XYjYnK8LhyyXOZF_fpmeHajeBfWdAO0gVch3obAEZyoYew/exec";
 
 
 export default async function handler(req, res) {
