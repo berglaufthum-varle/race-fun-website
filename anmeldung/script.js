@@ -14,7 +14,7 @@ const GOOGLE_SCRIPT_URL =
 const EVENT_DATUM = "2027-02-13";
 
 // Maximale Teilnehmerzahl
-const MAX_TEILNEHMER = 180;
+const MAX_TEILNEHMER = 120;
 
 
 /* 2. ELEMENTE AUS DEM HTML-FORMULAR */
