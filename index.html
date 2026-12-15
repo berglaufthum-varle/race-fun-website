@@ -867,6 +867,40 @@
     }
 
     /* =========================================================
+       KONTAKT
+       ========================================================= */
+    .contact-section {
+      padding: 48px 0;
+      background: var(--pale);
+      text-align: center;
+    }
+
+    .contact-section h2 {
+      margin-bottom: 12px;
+    }
+
+    .contact-section p {
+      margin: 0 0 22px;
+      color: var(--muted);
+    }
+
+    .contact-actions {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .contact-actions .button {
+      min-width: 190px;
+    }
+
+    .button-secondary {
+      background: var(--white);
+      color: var(--green);
+    }
+
+    /* =========================================================
        10. MOBILE ANSICHT
        Diese Regeln gelten für schmale Bildschirme.
        ========================================================= */
@@ -1390,6 +1424,23 @@
 
   </main>
 
+  <!-- Kontaktbereich am Seitenende -->
+  <section class="contact-section" id="links">
+    <div class="wrap">
+      <div class="eyebrow">Wir freuen uns auf deine Nachricht</div>
+      <h2>Kontakt</h2>
+      <p>Du hast Fragen? Schreib uns eine E-Mail oder ruf uns direkt an.</p>
+      <div class="contact-actions">
+        <a class="button button-primary" href="mailto:berglauf.thum@gmail.com" aria-label="E-Mail an Race&Fun senden">
+          E-Mail schreiben
+        </a>
+        <a class="button button-secondary" href="tel:+4368110315403" aria-label="Race&Fun anrufen">
+          Jetzt anrufen
+        </a>
+      </div>
+    </div>
+  </section>
+
   <!-- 7. FUSSZEILE: Vereinsdaten und Kontakt -->
   <footer class="site-footer">
     <div class="wrap footer-inner">
@@ -1400,7 +1451,7 @@
       </div>
 
       <div>
-        <a href="mailto:info@race-fun.com">Kontakt</a>
+        <a href="#links">Kontakt</a>
         &nbsp;·&nbsp;
         <a href="#links">Impressum</a>
         &nbsp;·&nbsp;
